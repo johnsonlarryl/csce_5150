@@ -1,13 +1,14 @@
 name: csce-5150
-
 channels:
   - conda-forge
   - defaults
-
 dependencies:
-  - matplotlib
-  - pandas
   - python=3.12.7
+  - networkx=3.6.*
+  - numpy=2.*
+  - pandas=2.*
+  - matplotlib=3.*
   - jupyter
+  - ipykernel
   - seaborn
   - tqdm
